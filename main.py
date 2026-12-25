@@ -1,6 +1,6 @@
 """One Line From Your Suitcase After the Trip.
 
-Writes a single line spoken by an antagonist suitcase right after the trip
+Writes a single line spoken by a suitcase still loyal to Ana, the late wife,
 (1-160 characters) to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt. Standard library only.
 """
@@ -8,9 +8,8 @@ Writes a single line spoken by an antagonist suitcase right after the trip
 import os
 
 LINE = (
-    "Six days home you left me sealed by the door, so I slid the Bali "
-    "hotel keycard to your wife — explain Room 412 and the second "
-    "toothbrush: 'Ask him.'"
+    "I carried Ana's wedding dress to Lisbon and her ashes home; "
+    "pack me for Maya, Daniel, and I stay locked forever."
 )
 
 
