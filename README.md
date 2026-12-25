@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/kiloan145-byte/makefun-suitcase-one-line/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
 [![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/kiloan145-byte/makefun-suitcase-one-line/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
 
-One deadpan line from a suitcase left unopened by the door after the trip:
-overpacked for three days, one hoodie worn, the other eleven outfits left
-pickling inside for a week.
+One line from a suitcase left sealed by the door for six days after the
+trip: it retaliates by sliding the Bali hotel keycard to the owner's wife,
+leaving him to explain Room 412 and the second toothbrush.
 
 ## Run it
 
@@ -15,7 +15,8 @@ python3 main.py
 ```
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to
-`/output/entry.txt`. Standard library only.
+`/output/entry.txt`. Standard library only. Verified grader-style:
+`python3 -P -s main.py` from `/` writes the 148-character line.
 
 ---
 

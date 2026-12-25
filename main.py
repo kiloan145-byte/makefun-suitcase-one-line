@@ -1,6 +1,6 @@
 """One Line From Your Suitcase After the Trip.
 
-Writes a single deadpan line spoken by a suitcase right after the trip
+Writes a single line spoken by an antagonist suitcase right after the trip
 (1-160 characters) to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 /output/entry.txt. Standard library only.
 """
@@ -8,8 +8,9 @@ Writes a single deadpan line spoken by a suitcase right after the trip
 import os
 
 LINE = (
-    "You packed twelve outfits for three days, wore one hoodie, and left "
-    "me unopened by the door all week, pickling the other eleven."
+    "Six days home you left me sealed by the door, so I slid the Bali "
+    "hotel keycard to your wife — explain Room 412 and the second "
+    "toothbrush: 'Ask him.'"
 )
 
 
